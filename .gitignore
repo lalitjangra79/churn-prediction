@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Generated fallback dataset (produced by a run with no data file)
+data/raw/customers.csv
+data/processed/*.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Everything else under data/, artifacts/ and reports/ is committed so a fresh
+# clone can start the app without training first.

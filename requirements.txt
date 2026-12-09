@@ -1,0 +1,19 @@
+# Python 3.13 (see runtime.txt)
+
+# Core
+numpy==2.5.2
+pandas==3.0.5
+scikit-learn==1.9.0
+scipy==1.18.0
+joblib==1.5.3
+
+# Visualisation and explanations
+matplotlib==3.11.1
+seaborn==0.13.2
+shap==0.54.1
+
+# Demo app
+streamlit==1.68.0
+
+# Development
+pytest==9.2.0
