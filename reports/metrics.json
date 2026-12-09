@@ -1,0 +1,830 @@
+{
+  "generated_at": "2026-12-09T09:15:00+00:00",
+  "model_name": "LogisticRegression",
+  "threshold": 0.19,
+  "cv_folds": 5,
+  "random_state": 42,
+  "test_size": 0.2,
+  "dataset": {
+    "rows": 7043,
+    "churn_rate": 0.2653698707936959,
+    "train_rows": 5634,
+    "test_rows": 1409,
+    "source": "C:\\Users\\lalit\\.config\\freebuff-desktop\\local-projects\\288cd344-759b-4cdc-9618-995366c80ebb\\data\\raw\\WA_Fn-UseC_-Telco-Customer-Churn.csv"
+  },
+  "metrics": {
+    "primary_metric": "pr_auc",
+    "test": {
+      "roc_auc": 0.8457671342581828,
+      "pr_auc": 0.6549344096619115,
+      "accuracy": 0.6990773598296665,
+      "precision": 0.4646892655367232,
+      "recall": 0.8796791443850267,
+      "f1": 0.6081330868761553,
+      "specificity": 0.633816425120773,
+      "brier_score": 0.13600478101667277,
+      "threshold": 0.19,
+      "true_positives": 329,
+      "false_positives": 379,
+      "true_negatives": 656,
+      "false_negatives": 45,
+      "base_rate": 0.2654364797728886,
+      "profit_net_profit": 54320.22004259851,
+      "profit_revenue_kept": 89720.2200425985,
+      "profit_offer_spend": 35400.0,
+      "profit_contacted": 708,
+      "profit_saved_customers": 115.14999999999999,
+      "profit_profit_per_contact": 76.72347463643857
+    },
+    "out_of_fold": {
+      "roc_auc": 0.8470937594187276,
+      "pr_auc": 0.6578356446835143,
+      "accuracy": 0.6984380546680866,
+      "precision": 0.46418539325842695,
+      "recall": 0.8842809364548495,
+      "f1": 0.6087957632972599,
+      "specificity": 0.6313119110896351,
+      "brier_score": 0.13443662985516366,
+      "threshold": 0.19,
+      "true_positives": 1322,
+      "false_positives": 1526,
+      "true_negatives": 2613,
+      "false_negatives": 173,
+      "base_rate": 0.2653532126375577
+    }
+  },
+  "business": {
+    "offer_cost": 50.0,
+    "remaining_months": 12.0,
+    "retention_success_rate": 0.35,
+    "monthly_revenue_assumption": 64.92996095136671,
+    "test_net_profit": 54320.22004259851,
+    "baseline_net_profit": 0.0,
+    "profit_per_contact": 76.72347463643857,
+    "customers_contacted": 708
+  },
+  "model_selection": {
+    "chosen": "LogisticRegression",
+    "chosen_pr_auc": 0.6602943742649083,
+    "top_by_pr_auc": "LogisticRegression",
+    "runner_up": "GradientBoosting",
+    "pr_auc_gap": 0.00042200937971392793,
+    "one_std": 0.01995475888298671,
+    "within_one_std": true,
+    "rule": "When the top two models are within one standard deviation of cross-validated PR-AUC, the difference is not meaningful and the simpler, explainable model is used."
+  },
+  "explanation": {
+    "method": "SHAP LinearExplainer on a plain LogisticRegression fitted on the encoded training matrix",
+    "base_model": "LogisticRegression",
+    "rows": 500,
+    "note": "SHAP explains the base model's log-odds. Calibration is a monotone link from log-odds to probability, so the sign and the order of the factors still hold for the final probability.",
+    "global": [
+      {
+        "feature": "InternetService",
+        "label": "Internet service",
+        "mean_abs_shap": 0.8418580197295881
+      },
+      {
+        "feature": "Contract",
+        "label": "Contract",
+        "mean_abs_shap": 0.6447992168687372
+      },
+      {
+        "feature": "tenure",
+        "label": "Customer tenure",
+        "mean_abs_shap": 0.5402831087284539
+      },
+      {
+        "feature": "MonthlyCharges",
+        "label": "Monthly charges",
+        "mean_abs_shap": 0.35204204138048406
+      },
+      {
+        "feature": "AvgMonthlyCharge",
+        "label": "Average monthly charge",
+        "mean_abs_shap": 0.34473234559390586
+      },
+      {
+        "feature": "OnlineSecurity",
+        "label": "Online security",
+        "mean_abs_shap": 0.31917510932990406
+      },
+      {
+        "feature": "StreamingMovies",
+        "label": "Streaming movies",
+        "mean_abs_shap": 0.3074995143128019
+      },
+      {
+        "feature": "TechSupport",
+        "label": "Tech support",
+        "mean_abs_shap": 0.29748069807939864
+      },
+      {
+        "feature": "StreamingTV",
+        "label": "Streaming TV",
+        "mean_abs_shap": 0.29722940812017024
+      },
+      {
+        "feature": "IsNewCustomer",
+        "label": "New customer (6 months or less)",
+        "mean_abs_shap": 0.2765942185872252
+      },
+      {
+        "feature": "PaymentMethod",
+        "label": "Payment method",
+        "mean_abs_shap": 0.27404349520456206
+      },
+      {
+        "feature": "MultipleLines",
+        "label": "Multiple lines",
+        "mean_abs_shap": 0.2676832122770079
+      },
+      {
+        "feature": "ServicesCount",
+        "label": "Number of add-on services",
+        "mean_abs_shap": 0.23904356556554934
+      },
+      {
+        "feature": "OnlineBackup",
+        "label": "Online backup",
+        "mean_abs_shap": 0.18152156184311208
+      },
+      {
+        "feature": "PaperlessBilling",
+        "label": "Paperless billing",
+        "mean_abs_shap": 0.16989080229574943
+      }
+    ],
+    "figure": "C:\\Users\\lalit\\.config\\freebuff-desktop\\local-projects\\288cd344-759b-4cdc-9618-995366c80ebb\\reports\\figures\\shap_summary.png"
+  },
+  "calibration": {
+    "method": "sigmoid",
+    "inner_folds": 5,
+    "test": {
+      "brier_score": 0.13600478101667277,
+      "brier_naive": 0.19497995497866552,
+      "brier_skill_score": 0.3024678817288975,
+      "base_rate": 0.2654364797728886,
+      "mean_predicted_probability": 0.2684586367770354
+    },
+    "out_of_fold": {
+      "brier_score": 0.13443662985516366,
+      "brier_naive": 0.19494088518048475,
+      "brier_skill_score": 0.31037232271364523,
+      "base_rate": 0.2653532126375577,
+      "mean_predicted_probability": 0.26589624301552006
+    },
+    "trials": [
+      {
+        "method": "sigmoid",
+        "brier_score": 0.13443662985516366,
+        "pr_auc": 0.6578356446835143,
+        "roc_auc": 0.8470937594187276,
+        "mean_probability": 0.26589624301552006
+      },
+      {
+        "method": "isotonic",
+        "brier_score": 0.13470841482047774,
+        "pr_auc": 0.6575937408367813,
+        "roc_auc": 0.846319736966501,
+        "mean_probability": 0.2661510254581012
+      }
+    ]
+  },
+  "risk_bands": {
+    "definition": "Quantiles of the calibrated probability: High = top 10%, Medium = next 20%, Low = the rest.",
+    "quantiles": {
+      "high": 0.9,
+      "medium": 0.7
+    },
+    "cutoffs": [
+      0.3858544002264766,
+      0.6573378095701606
+    ],
+    "test": [
+      {
+        "band": "Low",
+        "customers": 977,
+        "share": 0.6933995741660752,
+        "churn_rate": 0.1269191402251791,
+        "mean_probability": 0.12448797279434098,
+        "probability_from": 0.004500571636803447,
+        "probability_to": 0.385681087644809
+      },
+      {
+        "band": "Medium",
+        "customers": 284,
+        "share": 0.20156139105748758,
+        "churn_rate": 0.4964788732394366,
+        "mean_probability": 0.5134718889867553,
+        "probability_from": 0.3863706330116713,
+        "probability_to": 0.6544040257329032
+      },
+      {
+        "band": "High",
+        "customers": 148,
+        "share": 0.1050390347764372,
+        "churn_rate": 0.7364864864864865,
+        "mean_probability": 0.7486990089630625,
+        "probability_from": 0.6573585385867595,
+        "probability_to": 0.8968340457197336
+      }
+    ]
+  },
+  "budget": {
+    "at_contact_rates": [
+      {
+        "contact_rate": 0.1,
+        "contacted": 141,
+        "churners_caught": 106,
+        "precision": 0.75177304964539,
+        "recall": 0.28342245989304815,
+        "net_profit": 21856.81861554846,
+        "profit_per_contact": 155.01289798261317
+      },
+      {
+        "contact_rate": 0.2,
+        "contacted": 282,
+        "churners_caught": 188,
+        "precision": 0.6666666666666666,
+        "recall": 0.5026737967914439,
+        "net_profit": 37168.697167199156,
+        "profit_per_contact": 131.8038906638268
+      },
+      {
+        "contact_rate": 0.3,
+        "contacted": 423,
+        "churners_caught": 247,
+        "precision": 0.5839243498817966,
+        "recall": 0.660427807486631,
+        "net_profit": 46208.34149094782,
+        "profit_per_contact": 109.23957799278445
+      }
+    ],
+    "curve_figure": "reports/figures/profit_vs_budget.png"
+  },
+  "sensitivity": [
+    {
+      "offer_cost": 25.0,
+      "remaining_months": 6.0,
+      "retention_rate": 0.175,
+      "offer_factor": 0.5,
+      "revenue_factor": 0.5,
+      "retention_factor": 0.5,
+      "threshold": 0.38,
+      "contacted": 446,
+      "net_profit": 6030.467667731627,
+      "profit_per_contact": 13.521227954555219
+    },
+    {
+      "offer_cost": 25.0,
+      "remaining_months": 12.0,
+      "retention_rate": 0.175,
+      "offer_factor": 0.5,
+      "revenue_factor": 1.0,
+      "retention_factor": 0.5,
+      "threshold": 0.19,
+      "contacted": 708,
+      "net_profit": 27160.110021299253,
+      "profit_per_contact": 38.361737318219284
+    },
+    {
+      "offer_cost": 25.0,
+      "remaining_months": 18.0,
+      "retention_rate": 0.175,
+      "offer_factor": 0.5,
+      "revenue_factor": 1.5,
+      "retention_factor": 0.5,
+      "threshold": 0.11,
+      "contacted": 853,
+      "net_profit": 51078.399456869025,
+      "profit_per_contact": 59.88089033630601
+    },
+    {
+      "offer_cost": 50.0,
+      "remaining_months": 6.0,
+      "retention_rate": 0.175,
+      "offer_factor": 1.0,
+      "revenue_factor": 0.5,
+      "retention_factor": 0.5,
+      "threshold": 0.72,
+      "contacted": 90,
+      "net_profit": 749.5873429179983,
+      "profit_per_contact": 8.328748254644426
+    },
+    {
+      "offer_cost": 50.0,
+      "remaining_months": 12.0,
+      "retention_rate": 0.175,
+      "offer_factor": 1.0,
+      "revenue_factor": 1.0,
+      "retention_factor": 0.5,
+      "threshold": 0.38,
+      "contacted": 446,
+      "net_profit": 12060.935335463255,
+      "profit_per_contact": 27.042455909110437
+    },
+    {
+      "offer_cost": 50.0,
+      "remaining_months": 18.0,
+      "retention_rate": 0.175,
+      "offer_factor": 1.0,
+      "revenue_factor": 1.5,
+      "retention_factor": 0.5,
+      "threshold": 0.25,
+      "contacted": 606,
+      "net_profit": 32285.989361022373,
+      "profit_per_contact": 53.27721016670359
+    },
+    {
+      "offer_cost": 75.0,
+      "remaining_months": 6.0,
+      "retention_rate": 0.175,
+      "offer_factor": 1.5,
+      "revenue_factor": 0.5,
+      "retention_factor": 0.5,
+      "threshold": 0.93,
+      "contacted": 0,
+      "net_profit": 0.0,
+      "profit_per_contact": 0.0
+    },
+    {
+      "offer_cost": 75.0,
+      "remaining_months": 12.0,
+      "retention_rate": 0.175,
+      "offer_factor": 1.5,
+      "revenue_factor": 1.0,
+      "retention_factor": 0.5,
+      "threshold": 0.51,
+      "contacted": 283,
+      "net_profit": 4545.701501597447,
+      "profit_per_contact": 16.06254947560935
+    },
+    {
+      "offer_cost": 75.0,
+      "remaining_months": 18.0,
+      "retention_rate": 0.175,
+      "offer_factor": 1.5,
+      "revenue_factor": 1.5,
+      "retention_factor": 0.5,
+      "threshold": 0.38,
+      "contacted": 446,
+      "net_profit": 18091.403003194886,
+      "profit_per_contact": 40.563683863665666
+    },
+    {
+      "offer_cost": 25.0,
+      "remaining_months": 6.0,
+      "retention_rate": 0.35,
+      "offer_factor": 0.5,
+      "revenue_factor": 0.5,
+      "retention_factor": 1.0,
+      "threshold": 0.19,
+      "contacted": 708,
+      "net_profit": 27160.110021299253,
+      "profit_per_contact": 38.361737318219284
+    },
+    {
+      "offer_cost": 25.0,
+      "remaining_months": 12.0,
+      "retention_rate": 0.35,
+      "offer_factor": 0.5,
+      "revenue_factor": 1.0,
+      "retention_factor": 1.0,
+      "threshold": 0.07,
+      "contacted": 965,
+      "net_profit": 75412.63013844515,
+      "profit_per_contact": 78.14780325227477
+    },
+    {
+      "offer_cost": 25.0,
+      "remaining_months": 18.0,
+      "retention_rate": 0.35,
+      "offer_factor": 0.5,
+      "revenue_factor": 1.5,
+      "retention_factor": 1.0,
+      "threshold": 0.07,
+      "contacted": 965,
+      "net_profit": 125181.44520766774,
+      "profit_per_contact": 129.72170487841217
+    },
+    {
+      "offer_cost": 50.0,
+      "remaining_months": 6.0,
+      "retention_rate": 0.35,
+      "offer_factor": 1.0,
+      "revenue_factor": 0.5,
+      "retention_factor": 1.0,
+      "threshold": 0.38,
+      "contacted": 446,
+      "net_profit": 12060.935335463255,
+      "profit_per_contact": 27.042455909110437
+    },
+    {
+      "offer_cost": 50.0,
+      "remaining_months": 12.0,
+      "retention_rate": 0.35,
+      "offer_factor": 1.0,
+      "revenue_factor": 1.0,
+      "retention_factor": 1.0,
+      "threshold": 0.19,
+      "contacted": 708,
+      "net_profit": 54320.22004259851,
+      "profit_per_contact": 76.72347463643857
+    },
+    {
+      "offer_cost": 50.0,
+      "remaining_months": 18.0,
+      "retention_rate": 0.35,
+      "offer_factor": 1.0,
+      "revenue_factor": 1.5,
+      "retention_factor": 1.0,
+      "threshold": 0.11,
+      "contacted": 853,
+      "net_profit": 102156.79891373805,
+      "profit_per_contact": 119.76178067261202
+    },
+    {
+      "offer_cost": 75.0,
+      "remaining_months": 6.0,
+      "retention_rate": 0.35,
+      "offer_factor": 1.5,
+      "revenue_factor": 0.5,
+      "retention_factor": 1.0,
+      "threshold": 0.51,
+      "contacted": 283,
+      "net_profit": 4545.701501597447,
+      "profit_per_contact": 16.06254947560935
+    },
+    {
+      "offer_cost": 75.0,
+      "remaining_months": 12.0,
+      "retention_rate": 0.35,
+      "offer_factor": 1.5,
+      "revenue_factor": 1.0,
+      "retention_factor": 1.0,
+      "threshold": 0.3,
+      "contacted": 534,
+      "net_profit": 36853.04575079873,
+      "profit_per_contact": 69.01319428988526
+    },
+    {
+      "offer_cost": 75.0,
+      "remaining_months": 18.0,
+      "retention_rate": 0.35,
+      "offer_factor": 1.5,
+      "revenue_factor": 1.5,
+      "retention_factor": 1.0,
+      "threshold": 0.19,
+      "contacted": 708,
+      "net_profit": 81480.33006389777,
+      "profit_per_contact": 115.08521195465786
+    },
+    {
+      "offer_cost": 25.0,
+      "remaining_months": 6.0,
+      "retention_rate": 0.525,
+      "offer_factor": 0.5,
+      "revenue_factor": 0.5,
+      "retention_factor": 1.5,
+      "threshold": 0.11,
+      "contacted": 853,
+      "net_profit": 51078.39945686901,
+      "profit_per_contact": 59.88089033630599
+    },
+    {
+      "offer_cost": 25.0,
+      "remaining_months": 12.0,
+      "retention_rate": 0.525,
+      "offer_factor": 0.5,
+      "revenue_factor": 1.0,
+      "retention_factor": 1.5,
+      "threshold": 0.07,
+      "contacted": 965,
+      "net_profit": 125181.44520766771,
+      "profit_per_contact": 129.72170487841214
+    },
+    {
+      "offer_cost": 25.0,
+      "remaining_months": 18.0,
+      "retention_rate": 0.525,
+      "offer_factor": 0.5,
+      "revenue_factor": 1.5,
+      "retention_factor": 1.5,
+      "threshold": 0.05,
+      "contacted": 1043,
+      "net_profit": 200339.02033546328,
+      "profit_per_contact": 192.0795976370693
+    },
+    {
+      "offer_cost": 50.0,
+      "remaining_months": 6.0,
+      "retention_rate": 0.525,
+      "offer_factor": 1.0,
+      "revenue_factor": 0.5,
+      "retention_factor": 1.5,
+      "threshold": 0.25,
+      "contacted": 606,
+      "net_profit": 32285.989361022366,
+      "profit_per_contact": 53.277210166703576
+    },
+    {
+      "offer_cost": 50.0,
+      "remaining_months": 12.0,
+      "retention_rate": 0.525,
+      "offer_factor": 1.0,
+      "revenue_factor": 1.0,
+      "retention_factor": 1.5,
+      "threshold": 0.11,
+      "contacted": 853,
+      "net_profit": 102156.79891373802,
+      "profit_per_contact": 119.76178067261198
+    },
+    {
+      "offer_cost": 50.0,
+      "remaining_months": 18.0,
+      "retention_rate": 0.525,
+      "offer_factor": 1.0,
+      "revenue_factor": 1.5,
+      "retention_factor": 1.5,
+      "threshold": 0.07,
+      "contacted": 965,
+      "net_profit": 175709.66781150157,
+      "profit_per_contact": 182.0825573176182
+    },
+    {
+      "offer_cost": 75.0,
+      "remaining_months": 6.0,
+      "retention_rate": 0.525,
+      "offer_factor": 1.5,
+      "revenue_factor": 0.5,
+      "retention_factor": 1.5,
+      "threshold": 0.38,
+      "contacted": 446,
+      "net_profit": 18091.40300319488,
+      "profit_per_contact": 40.563683863665645
+    },
+    {
+      "offer_cost": 75.0,
+      "remaining_months": 12.0,
+      "retention_rate": 0.525,
+      "offer_factor": 1.5,
+      "revenue_factor": 1.0,
+      "retention_factor": 1.5,
+      "threshold": 0.19,
+      "contacted": 708,
+      "net_profit": 81480.33006389774,
+      "profit_per_contact": 115.08521195465782
+    },
+    {
+      "offer_cost": 75.0,
+      "remaining_months": 18.0,
+      "retention_rate": 0.525,
+      "offer_factor": 1.5,
+      "revenue_factor": 1.5,
+      "retention_factor": 1.5,
+      "threshold": 0.11,
+      "contacted": 853,
+      "net_profit": 153235.19837060705,
+      "profit_per_contact": 179.642671008918
+    }
+  ],
+  "segments": [
+    {
+      "contract": "Month-to-month",
+      "tenure_group": "New (0-6 months)",
+      "customers": 1413,
+      "share": 0.20062473377821952,
+      "churn_rate": 0.5520169851380042,
+      "mean_probability": 0.5389413794682829,
+      "recommended_action": "Offer a 12-month contract with a discount in the first weeks."
+    },
+    {
+      "contract": "Month-to-month",
+      "tenure_group": "Developing (7-24 months)",
+      "customers": 1318,
+      "share": 0.18713616356666193,
+      "churn_rate": 0.3960546282245827,
+      "mean_probability": 0.38991470999611627,
+      "recommended_action": "Call first: bundle tech support with a small discount."
+    },
+    {
+      "contract": "Month-to-month",
+      "tenure_group": "Loyal (25+ months)",
+      "customers": 1144,
+      "share": 0.16243078233707228,
+      "churn_rate": 0.30856643356643354,
+      "mean_probability": 0.3290125757267328,
+      "recommended_action": "Price check only: they stay, so a big offer wastes money."
+    },
+    {
+      "contract": "One year",
+      "tenure_group": "New (0-6 months)",
+      "customers": 39,
+      "share": 0.005537413034218373,
+      "churn_rate": 0.10256410256410256,
+      "mean_probability": 0.1613550776195072,
+      "recommended_action": "Send a welcome add-on offer, no discount needed."
+    },
+    {
+      "contract": "One year",
+      "tenure_group": "Developing (7-24 months)",
+      "customers": 282,
+      "share": 0.0400397557858867,
+      "churn_rate": 0.08865248226950355,
+      "mean_probability": 0.09973969079576908,
+      "recommended_action": "Upsell an add-on and confirm the renewal date."
+    },
+    {
+      "contract": "One year",
+      "tenure_group": "Loyal (25+ months)",
+      "customers": 1152,
+      "share": 0.163566661933835,
+      "churn_rate": 0.1189236111111111,
+      "mean_probability": 0.11791459087681609,
+      "recommended_action": "Keep on standard service; review at renewal."
+    },
+    {
+      "contract": "Two year",
+      "tenure_group": "New (0-6 months)",
+      "customers": 29,
+      "share": 0.004117563538264944,
+      "churn_rate": 0.0,
+      "mean_probability": 0.06340415417156625,
+      "recommended_action": "No campaign: the contract already protects revenue."
+    },
+    {
+      "contract": "Two year",
+      "tenure_group": "Developing (7-24 months)",
+      "customers": 129,
+      "share": 0.018316058497799232,
+      "churn_rate": 0.0,
+      "mean_probability": 0.02800227682708932,
+      "recommended_action": "No campaign: monitor service quality only."
+    },
+    {
+      "contract": "Two year",
+      "tenure_group": "Loyal (25+ months)",
+      "customers": 1537,
+      "share": 0.21823086752804202,
+      "churn_rate": 0.031229668184775537,
+      "mean_probability": 0.030983850598481372,
+      "recommended_action": "No campaign: use them for referral and review asks."
+    }
+  ],
+  "comparison": [
+    {
+      "model": "LogisticRegression",
+      "fit_seconds": 6.84,
+      "roc_auc_mean": 0.8473921819399244,
+      "roc_auc_std": 0.011619172128042378,
+      "pr_auc_mean": 0.6602943742649083,
+      "pr_auc_std": 0.016533194301119686,
+      "f1_mean": 0.6301276674478001,
+      "f1_std": 0.024212064187908035,
+      "accuracy_mean": 0.7523994446029243,
+      "accuracy_std": 0.015442373156900188
+    },
+    {
+      "model": "GradientBoosting",
+      "fit_seconds": 5.49,
+      "roc_auc_mean": 0.8463992500729356,
+      "roc_auc_std": 0.010885875239042412,
+      "pr_auc_mean": 0.6598723648851944,
+      "pr_auc_std": 0.01995475888298671,
+      "f1_mean": 0.574509789138743,
+      "f1_std": 0.024306400428203184,
+      "accuracy_mean": 0.7990792764708015,
+      "accuracy_std": 0.010269885262622581
+    },
+    {
+      "model": "RandomForest",
+      "fit_seconds": 9.12,
+      "roc_auc_mean": 0.8442846795062767,
+      "roc_auc_std": 0.009439727039092799,
+      "pr_auc_mean": 0.6540101823994215,
+      "pr_auc_std": 0.024447987632893,
+      "f1_mean": 0.6327478259816269,
+      "f1_std": 0.02433182737752951,
+      "accuracy_mean": 0.7788449505989746,
+      "accuracy_std": 0.01171054586666358
+    },
+    {
+      "model": "HistGradientBoosting",
+      "fit_seconds": 2.47,
+      "roc_auc_mean": 0.8322100418221868,
+      "roc_auc_std": 0.006414386780328046,
+      "pr_auc_mean": 0.633661040062473,
+      "pr_auc_std": 0.022778529536090313,
+      "f1_mean": 0.6175138383858542,
+      "f1_std": 0.013898354894418314,
+      "accuracy_mean": 0.7731628476550865,
+      "accuracy_std": 0.0033063094899131317
+    },
+    {
+      "model": "DummyBaseline",
+      "fit_seconds": 0.2,
+      "roc_auc_mean": 0.5,
+      "roc_auc_std": 0.0,
+      "pr_auc_mean": 0.2653532460941748,
+      "pr_auc_std": 9.424729039040346e-05,
+      "f1_mean": 0.0,
+      "f1_std": 0.0,
+      "accuracy_mean": 0.7346467539058252,
+      "accuracy_std": 9.424729039042568e-05
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "tenure",
+      "importance": 0.08684860132453065,
+      "std": 0.0070996865721047984
+    },
+    {
+      "feature": "IsNewCustomer",
+      "importance": 0.056175449486750864,
+      "std": 0.00546414479043013
+    },
+    {
+      "feature": "MonthlyCharges",
+      "importance": 0.028864587525398822,
+      "std": 0.009441103808396356
+    },
+    {
+      "feature": "AvgMonthlyCharge",
+      "importance": 0.02630939865336046,
+      "std": 0.009478805667868889
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "importance": 0.022445955378552318,
+      "std": 0.012918530273592342
+    },
+    {
+      "feature": "Contract_Month-to-month",
+      "importance": 0.016358778381951898,
+      "std": 0.002855050090113365
+    },
+    {
+      "feature": "InternetService_DSL",
+      "importance": 0.0163401113743628,
+      "std": 0.009570133535041476
+    },
+    {
+      "feature": "Contract_Two year",
+      "importance": 0.015420672193472295,
+      "std": 0.007105534536087326
+    },
+    {
+      "feature": "ServicesCount",
+      "importance": 0.008132940542841194,
+      "std": 0.0025149773770232037
+    },
+    {
+      "feature": "PaperlessBilling",
+      "importance": 0.0050801033682037035,
+      "std": 0.004833203377278713
+    },
+    {
+      "feature": "TechSupport_No",
+      "importance": 0.004716189690268324,
+      "std": 0.0010980163194026357
+    },
+    {
+      "feature": "ChargeDelta",
+      "importance": 0.004633444181645063,
+      "std": 0.0018353065445628426
+    },
+    {
+      "feature": "PaymentMethod_Mailed check",
+      "importance": 0.00462092670791987,
+      "std": 0.0028577133989796254
+    },
+    {
+      "feature": "TechSupport_Yes",
+      "importance": 0.004538105092778277,
+      "std": 0.002700708156300812
+    },
+    {
+      "feature": "HasSupportBundle",
+      "importance": 0.004072073841275814,
+      "std": 0.0024085250090170244
+    }
+  ],
+  "environment": {
+    "python": "3.13.14",
+    "pandas": "3.0.5",
+    "scikit_learn": "1.9.0",
+    "numpy": "2.5.2"
+  },
+  "figures": {
+    "roc_pr": "C:\\Users\\lalit\\.config\\freebuff-desktop\\local-projects\\288cd344-759b-4cdc-9618-995366c80ebb\\reports\\figures\\roc_pr_curve.png",
+    "confusion": "C:\\Users\\lalit\\.config\\freebuff-desktop\\local-projects\\288cd344-759b-4cdc-9618-995366c80ebb\\reports\\figures\\confusion_matrix.png",
+    "threshold": "C:\\Users\\lalit\\.config\\freebuff-desktop\\local-projects\\288cd344-759b-4cdc-9618-995366c80ebb\\reports\\figures\\threshold_profit.png",
+    "comparison": "C:\\Users\\lalit\\.config\\freebuff-desktop\\local-projects\\288cd344-759b-4cdc-9618-995366c80ebb\\reports\\figures\\model_comparison.png",
+    "importance": "C:\\Users\\lalit\\.config\\freebuff-desktop\\local-projects\\288cd344-759b-4cdc-9618-995366c80ebb\\reports\\figures\\permutation_importance.png",
+    "calibration": "C:\\Users\\lalit\\.config\\freebuff-desktop\\local-projects\\288cd344-759b-4cdc-9618-995366c80ebb\\reports\\figures\\calibration_curve.png",
+    "budget": "C:\\Users\\lalit\\.config\\freebuff-desktop\\local-projects\\288cd344-759b-4cdc-9618-995366c80ebb\\reports\\figures\\profit_vs_budget.png",
+    "shap": "C:\\Users\\lalit\\.config\\freebuff-desktop\\local-projects\\288cd344-759b-4cdc-9618-995366c80ebb\\reports\\figures\\shap_summary.png"
+  }
+}

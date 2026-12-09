@@ -1,0 +1,10 @@
+contract,tenure_group,customers,share,churn_rate,mean_probability,recommended_action
+Month-to-month,New (0-6 months),1413,0.20062473377821952,0.5520169851380042,0.5389413794682829,Offer a 12-month contract with a discount in the first weeks.
+Month-to-month,Developing (7-24 months),1318,0.18713616356666193,0.3960546282245827,0.38991470999611627,Call first: bundle tech support with a small discount.
+Month-to-month,Loyal (25+ months),1144,0.16243078233707228,0.30856643356643354,0.3290125757267328,"Price check only: they stay, so a big offer wastes money."
+One year,New (0-6 months),39,0.005537413034218373,0.10256410256410256,0.1613550776195072,"Send a welcome add-on offer, no discount needed."
+One year,Developing (7-24 months),282,0.0400397557858867,0.08865248226950355,0.09973969079576908,Upsell an add-on and confirm the renewal date.
+One year,Loyal (25+ months),1152,0.163566661933835,0.1189236111111111,0.11791459087681609,Keep on standard service; review at renewal.
+Two year,New (0-6 months),29,0.004117563538264944,0.0,0.06340415417156625,No campaign: the contract already protects revenue.
+Two year,Developing (7-24 months),129,0.018316058497799232,0.0,0.02800227682708932,No campaign: monitor service quality only.
+Two year,Loyal (25+ months),1537,0.21823086752804202,0.031229668184775537,0.030983850598481372,No campaign: use them for referral and review asks.
