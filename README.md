@@ -16,9 +16,9 @@ The threshold is chosen from out-of-fold data by maximising net profit, not by u
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.4%2B-orange)
 ![Streamlit](https://img.shields.io/badge/streamlit-demo-ff4b4b)
-![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/lalitjangra79/churn-prediction/actions/workflows/ci.yml/badge.svg)
 
-- **Live demo:** _add Streamlit Community Cloud URL here_
+- **Live demo:** [https://churn-predictor-1905.streamlit.app](https://churn-predictor-1905.streamlit.app)
 - **CI:** GitHub Actions runs the test suite and a training smoke test on every push
   (`.github/workflows/ci.yml`).
 
