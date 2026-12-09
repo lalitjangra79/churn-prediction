@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:15:00+00:00",
+  "generated_at": "2026-12-09T10:14:25+00:00",
   "model_name": "LogisticRegression",
   "threshold": 0.19,
   "cv_folds": 5,
@@ -675,7 +675,7 @@
   "comparison": [
     {
       "model": "LogisticRegression",
-      "fit_seconds": 6.84,
+      "fit_seconds": 8.3,
       "roc_auc_mean": 0.8473921819399244,
       "roc_auc_std": 0.011619172128042378,
       "pr_auc_mean": 0.6602943742649083,
@@ -687,7 +687,7 @@
     },
     {
       "model": "GradientBoosting",
-      "fit_seconds": 5.49,
+      "fit_seconds": 13.99,
       "roc_auc_mean": 0.8463992500729356,
       "roc_auc_std": 0.010885875239042412,
       "pr_auc_mean": 0.6598723648851944,
@@ -699,7 +699,7 @@
     },
     {
       "model": "RandomForest",
-      "fit_seconds": 9.12,
+      "fit_seconds": 14.48,
       "roc_auc_mean": 0.8442846795062767,
       "roc_auc_std": 0.009439727039092799,
       "pr_auc_mean": 0.6540101823994215,
@@ -711,7 +711,7 @@
     },
     {
       "model": "HistGradientBoosting",
-      "fit_seconds": 2.47,
+      "fit_seconds": 6.77,
       "roc_auc_mean": 0.8322100418221868,
       "roc_auc_std": 0.006414386780328046,
       "pr_auc_mean": 0.633661040062473,
@@ -723,7 +723,7 @@
     },
     {
       "model": "DummyBaseline",
-      "fit_seconds": 0.2,
+      "fit_seconds": 0.4,
       "roc_auc_mean": 0.5,
       "roc_auc_std": 0.0,
       "pr_auc_mean": 0.2653532460941748,

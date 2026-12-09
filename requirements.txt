@@ -1,4 +1,4 @@
-# Python 3.13 (see runtime.txt)
+# Python 3.12 (see runtime.txt)
 
 # Core
 numpy==2.5.2
